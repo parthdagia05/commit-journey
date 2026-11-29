@@ -1,19 +1,12 @@
 {
-  "generated": "2026-11-28T14:14:28.910Z",
+  "generated": "2026-11-29T14:16:29.973Z",
   "login": "parthdagia05",
   "calendar": {
-    "start": "2025-11-23",
-    "end": "2026-11-28",
-    "total": 1726,
+    "start": "2025-11-30",
+    "end": "2026-11-29",
+    "total": 1730,
     "max": 216,
     "counts": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
       0,
       0,
       0,
@@ -377,16 +370,17 @@
       1,
       3,
       17,
-      0
+      0,
+      4
     ]
   },
   "prs": {
-    "merged": 204,
-    "upstreamMerged": 177,
+    "merged": 205,
+    "upstreamMerged": 178,
     "upstreamRepos": 12,
     "upstreamOrgs": 10,
     "byOrg": {
-      "sugarlabs": 110,
+      "sugarlabs": 111,
       "kubescape": 39,
       "WasmEdge": 10,
       "besu-eth": 6,
@@ -399,7 +393,7 @@
     },
     "byRepo": {
       "sugarlabs/musicblocks": 58,
-      "sugarlabs/musicblocks-v4": 40,
+      "sugarlabs/musicblocks-v4": 41,
       "kubescape/kubescape": 39,
       "parthdagia05/schemago": 13,
       "sugarlabs/www-v2": 12,
