@@ -1,19 +1,12 @@
 {
-  "generated": "2026-12-19T10:47:32.463Z",
+  "generated": "2026-12-20T10:51:34.676Z",
   "login": "parthdagia05",
   "calendar": {
-    "start": "2025-12-14",
-    "end": "2026-12-19",
-    "total": 1868,
+    "start": "2025-12-21",
+    "end": "2026-12-20",
+    "total": 1875,
     "max": 216,
     "counts": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
       0,
       1,
       5,
@@ -377,11 +370,12 @@
       1,
       16,
       30,
-      4
+      4,
+      7
     ]
   },
   "prs": {
-    "merged": 210,
+    "merged": 212,
     "upstreamMerged": 181,
     "upstreamRepos": 13,
     "upstreamOrgs": 11,
@@ -407,9 +401,9 @@
       "WasmEdge/WasmEdge": 10,
       "parthdagia05/mandate": 9,
       "besu-eth/besu": 6,
+      "parthdagia05/angithi": 4,
       "eth-protocol-fellows/cohort-seven": 4,
       "upstream-oss/commitquest": 3,
-      "parthdagia05/ember-watch": 2,
       "parthdagia05/commit-journey": 2,
       "raghav095/ATA-Assistant": 2,
       "parthdagia05/BigO": 2,
